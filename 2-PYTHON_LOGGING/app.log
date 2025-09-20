@@ -1,0 +1,8 @@
+2025-08-20 22:29:44 module1 DEBUG THis is debug message for module1
+2025-08-20 22:29:44 module2 WARNING This is warning message for module2
+2025-08-20 22:30:59 module1 DEBUG THis is debug message for module1
+2025-08-20 22:30:59 module2 WARNING This is warning message for module2
+2025-08-20 22:30:59 module2 ERROR This is error message
+2025-08-20 22:31:11 module1 DEBUG THis is debug message for module1
+2025-08-20 22:31:11 module2 WARNING This is warning message for module2
+2025-08-20 22:31:11 module2 ERROR This is error message
